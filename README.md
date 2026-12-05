@@ -10,6 +10,20 @@ The `dayEnabled` setting controls filing. When it is off, the date stays stored 
 
 Confirm with your clinician before you start an activity. Return Day keeps the record. It does not make the clinical decision.
 
+Website: https://imrandev.bd
+
+## Features
+
+- **One activity, one date.** Each return mark holds an activity name, the clinic that wrote the date, the calendar day, and a short note about where that date sits.
+- **CLEAR_DAY.** The job counts whole days from today to the clinic date. It files the wait sentence while the date is ahead, and the arrival sentence on the date and after it.
+- **dayEnabled.** Admins can hold the filing. The stored date remains. The job records that the flag is off and does not write either sentence.
+- **Lime stamp.** Every card shows the clinic date as a lime stamp on a navy field, in light mode and in dark mode.
+- **Notices.** When a sentence is filed and notices are on, the member sees the same sentence in the notice list.
+- **CSV.** Members export their own marks. Admins and staff with export permission download the full field.
+- **Roles.** ADMIN, STAFF, and USER. Staff can work the desk. Server actions refuse role edits and user deletion for staff.
+- **Audit.** Sign-ins, mark changes, job runs, journal edits, and setting changes are written to the audit log.
+- **Journal.** The public journal explains clearance dates and whole-day counting. Admins publish posts from the desk.
+
 ## Stack
 
 Next.js 15 App Router, TypeScript, Tailwind CSS, ESLint, Prisma with SQLite at `prisma/dev.db`, bcryptjs password hashes, and jose HS256 sessions in an httpOnly cookie. Route protection lives in `src/middleware.ts`.
